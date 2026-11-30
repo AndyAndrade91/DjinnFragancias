@@ -11893,10 +11893,10 @@ indicadores: [
   "id": "yeah",
   "nombre": "Yeah! - Maison Alhambra",
   "genero": null,
-  "ml": null,
+  "ml": 100,
   "etiqueta": "",
-  "color": "#c4aa76",
-  "desc": "Perfil aromático con acordes de fresco especiado, aromático, amaderado, afrutados.",
+  "color": "#536461",
+  "desc": "Manzana, jengibre y bergamota en la salida; salvia, bayas de enebro y geranio en el corazón; Amberwood, haba tonka, cedro, vetiver e incienso de olíbano (franquincienso) en la base.",
   "indicadores": [
     [
       "Invierno",
@@ -11960,8 +11960,7 @@ indicadores: [
       "Verde",
       53
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "reyna",
