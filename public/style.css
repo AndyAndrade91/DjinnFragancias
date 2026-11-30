@@ -268,6 +268,27 @@ select { padding: .5rem 2rem .5rem .9rem; border-radius: 999px; border: 1px soli
 .info .ml { color: var(--mute); font-size: .82rem; }
 .card .accion { padding: .4rem 1rem 1rem; margin-top: auto; }
 
+/* Disponibilidad y precio confirmado: crema para consultar, verde para stock. */
+.stock-info { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .8rem; margin-top: .65rem; min-width: 0; }
+.stock-estado { display: inline-flex; align-items: center; gap: .3rem; max-width: 100%; padding: .3rem .6rem; border: 1px solid var(--linea-oro); border-radius: 10px; background: var(--bg); color: #6d542d; font-size: .76rem; font-weight: 600; line-height: 1.35; text-align: left; }
+.stock-estado > span { flex: none; }
+.stock-disponible { color: #20513f; border-color: #c6ddd1; background: #edf5ef; }
+.stock-precio { color: var(--ink); font-family: var(--display); font-size: 1.3rem; font-weight: 500; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.stock-moneda { color: var(--mute); font-family: var(--texto); font-size: .65rem; font-weight: 500; letter-spacing: .04em; }
+.stock-sin-precio { color: var(--mute); font-size: .8rem; }
+.card .stock-info { flex-direction: column; align-items: flex-start; gap: .5rem; }
+.ficha-stock { padding: 1rem 1.15rem; border: 1px solid var(--line); border-radius: 16px; background: var(--bg); }
+.ficha-stock .stock-info { margin: 0; justify-content: space-between; }
+.ficha-stock .stock-precio { font-size: 1.75rem; }
+.fila-c .stock-info { margin: .35rem 0 .7rem; gap: .4rem; }
+.fila-c .stock-precio { font-size: 1.1rem; }
+.comparacion-item .stock-info { margin-bottom: .8rem; }
+@media (max-width: 600px) {
+  .card .stock-estado { padding: .25rem .4rem; font-size: .68rem; }
+  .card .stock-precio { font-size: 1.15rem; }
+  .ficha-stock { padding: .85rem; }
+}
+
 /* Botón seleccionar y cantidad (tarjeta, ficha y panel) */
 .btn-add { width: 100%; display: inline-flex; justify-content: center; align-items: center; gap: .5rem; padding: .7rem 1rem; border-radius: 999px; background: var(--acc); color: var(--acc-ink); font-weight: 500; transition: filter .2s, transform .15s; }
 .btn-add:hover { filter: brightness(1.1); }

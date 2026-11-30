@@ -13,8 +13,9 @@
 ## Modelo de negocio y consultas
 
 - La web es un catálogo para explorar fragancias y consultar sus precios por WhatsApp. Mi selección no compra ni reserva productos.
-- Nunca agregar precios públicos, aproximados, estimados, tachados ni cotizaciones automáticas.
-- Nunca agregar indicadores de stock, inventario, disponibilidad, agotados o últimas unidades. Los productos se pueden conseguir por encargo.
+- Mostrar stock y precios unitarios públicos únicamente cuando el usuario proporciona cantidades y precios confirmados. Mantener esos datos en `INVENTARIO`, por ID exacto, en pesos uruguayos (UYU).
+- Los perfumes sin cantidad confirmada positiva muestran «Stock a consultar». No inferir existencias por marca, aroma, tamaño o edición, ni inventar precios, descuentos, agotados o urgencia comercial.
+- El stock es informativo: Mi selección no descuenta ni reserva unidades. No automatizar cambios de inventario ni cotizaciones.
 - No agregar checkout automático ni prometer condiciones o tiempos de entrega. Envíos, pagos y otros detalles se coordinan personalmente.
 - Los mensajes de WhatsApp deben ser cortos y naturales y consultar solamente precios; sin enlaces de productos ni preguntas automáticas por disponibilidad, stock, entrega, demoras o pagos.
 - Ejemplo individual: `¡Hola Djinn! ¿Me decís el precio de Khamrah - Lattafa? ¡Gracias!`

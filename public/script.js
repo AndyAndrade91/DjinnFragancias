@@ -17,6 +17,33 @@ const waLink = (msg) =>
 const FOTO_EXT = "jpg";
 const TIPOS_FOTO = ["Perfume", "Notas"];
 
+/* Stock confirmado y precio unitario en pesos uruguayos.
+   Actualizar por ID exacto: otro tamaño o edición no comparte existencias.
+   Si falta un perfume o su cantidad es 0, se muestra «Stock a consultar».
+   Usar precio: null cuando todavía no hay un precio confirmado. */
+const INVENTARIO = {
+  "odyssey-spectra": { cantidad: 1, precio: 2500 },
+  "hawas-for-him": { cantidad: 1, precio: 2300 },
+  "liquid-brun": { cantidad: 1, precio: 2700 },
+  "fakhar-black": { cantidad: 1, precio: 2150 },
+  "hawas-ice": { cantidad: 1, precio: 2580 },
+};
+const precioUYU = new Intl.NumberFormat("es-UY", {
+  style: "currency", currency: "UYU", minimumFractionDigits: 0, maximumFractionDigits: 2,
+});
+
+function stockHTML(p) {
+  const dato = INVENTARIO[p.id];
+  const disponible = Number.isSafeInteger(dato?.cantidad) && dato.cantidad > 0;
+  if (!disponible) {
+    return `<span class="stock-info"><span class="stock-estado stock-consultar"><span aria-hidden="true">◇</span> Stock a consultar</span></span>`;
+  }
+  const precio = Number.isFinite(dato.precio) && dato.precio > 0
+    ? `<span class="stock-precio">${precioUYU.format(dato.precio)} <span class="stock-moneda">UYU</span></span>`
+    : `<span class="stock-sin-precio">Precio a consultar</span>`;
+  return `<span class="stock-info"><span class="stock-estado stock-disponible"><span aria-hidden="true">✓</span> En stock · ${dato.cantidad} ${dato.cantidad === 1 ? "unidad" : "unidades"}</span>${precio}</span>`;
+}
+
 /* Cada perfume es un bloque. Para agregar uno, copiá un bloque y cambiá los datos.
    El orden es: id, nombre, genero, ml, etiqueta, color, desc  y al final
    indicadores + acordes PEGADOS (tal cual los scrapeás de Fragantica).
@@ -16654,6 +16681,7 @@ function renderCarrito() {
           return `<div class="fila-c" data-id="${id}">
         <span class="mini" style="--c:${p.color}">${imagen(p, 0)}</span>
         <div><b>${esc(p.nombre)}</b>${p.ml ? `<small>${p.ml} ML</small>` : ""}
+          ${stockHTML(p)}
           <div class="stepper" role="group" aria-label="Cantidad de ${esc(p.nombre)}"><button data-menos aria-label="Quitar uno">−</button><span>${n}</span><button data-mas aria-label="Agregar uno">+</button></div></div>
         <div class="der"><button class="quitar" data-quitar>Eliminar</button></div>
       </div>`;
@@ -16777,6 +16805,7 @@ function tarjeta(p, posicion = 99) {
       ${tipoHTML(p)}
       <h3>${esc(p.corto)}</h3>
       ${p.ml ? `<span class="fila"><span class="ml">${p.ml} ML</span></span>` : ""}
+      ${stockHTML(p)}
       ${afinHTML(p)}
     </button>
     <div class="accion">${accionHTML(p)}</div>
@@ -17094,6 +17123,8 @@ function abrir(id, desdeEnlace = false) {
   $("#f-nombre").textContent = p.corto;
 
   $("#f-formato").textContent = p.ml ? `Eau de parfum · ${p.ml} ml` : "";
+
+  $("#f-stock").innerHTML = stockHTML(p);
 
   $("#f-desc").textContent = p.desc;
 
@@ -17765,12 +17796,13 @@ function mostrarComparacion() {
   const [a, b] = comparando.map(porId);
   const comun = enComun(a, b);
   $("#comparar-cuerpo").innerHTML =
-    `<p class="experiencia-sub">Comparación basada en acordes principales y preferencias de uso. No representa duración, precio ni disponibilidad.</p>
+    `<p class="experiencia-sub">Comparación basada en acordes principales y preferencias de uso.</p>
     <div class="comparacion-grid">${[a, b]
       .map(
         (
           p,
         ) => `<article class="comparacion-item"><span class="comp-foto" style="--c:${p.color}">${imagen(p, 0, true)}</span><span class="genio-marca">${esc(p.marca)}${p.genero ? ` · ${esc(p.genero)}` : ""}</span><h3>${esc(nombreComparacion(p))}</h3>
+    ${stockHTML(p)}
     <h4>Acordes principales</h4>${[...p.acordes]
       .sort((x, y) => y[1] - x[1])
       .slice(0, 5)
