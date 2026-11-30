@@ -32,6 +32,12 @@ const precioUYU = new Intl.NumberFormat("es-UY", {
   style: "currency", currency: "UYU", minimumFractionDigits: 0, maximumFractionDigits: 2,
 });
 
+function tieneStockConPrecio(p) {
+  const dato = INVENTARIO[p.id];
+  return Number.isSafeInteger(dato?.cantidad) && dato.cantidad > 0 &&
+    Number.isFinite(dato.precio) && dato.precio > 0;
+}
+
 function stockHTML(p) {
   const dato = INVENTARIO[p.id];
   const disponible = Number.isSafeInteger(dato?.cantidad) && dato.cantidad > 0;
@@ -111,7 +117,7 @@ const PERFUMES = [
     nombre: "Khamrah Qahwa - Lattafa",
     genero: "Unisex",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#5a3928",
     desc: "Una fragancia dulce y especiada que combina canela, cardamomo y jengibre en la salida, con praliné, frutas confitadas y flores blancas en el corazón, sobre una base de café, vainilla, haba tonka, benjuí y almizcle.",
     indicadores: [
@@ -137,7 +143,7 @@ const PERFUMES = [
     nombre: "Khamrah Dukhan - Lattafa",
     genero: "Unisex",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#4a3027",
     desc: "Una fragancia intensa, cálida y ahumada que abre con mandarina, pimienta de Jamaica y especias ahumadas, continúa con ládano, flor de azahar, incienso y pachulí, y termina con tabaco, ámbar, haba tonka, benjuí y praliné.",
     indicadores: [
@@ -192,7 +198,7 @@ const PERFUMES = [
     nombre: "Fakhar Black - Lattafa",
     genero: "Hombre",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#1c1c24",
     desc: "Una fragancia fresca, limpia y muy masculina, con un fondo cálido. Versátil para el día a día y para la noche.",
     indicadores: [
@@ -390,7 +396,7 @@ const PERFUMES = [
     nombre: "Hawas Ice - Rasasi",
     genero: "Hombre",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#a8dce8",
     desc: "Una fragancia fresca y refrescante, con un estilo moderno ideal para los días cálidos.",
     indicadores: [
@@ -2189,7 +2195,7 @@ indicadores: [
     nombre: "Club de Nuit Intense Man - Armaf",
     genero: "Hombre",
     ml: 105,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#171717",
     desc: "Una interpretación intensa y sofisticada con limón, piña, bergamota, grosella negra y manzana en la salida, seguida de abedul, jazmín y rosa, sobre un fondo de ámbar gris, almizcle, pachulí y vainilla.",
     indicadores: [
@@ -2703,7 +2709,7 @@ indicadores: [
     nombre: "Asad - Lattafa",
     genero: "Hombre",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#171717",
     desc: "Una fragancia intensa y especiada que combina pimienta negra, piña y tabaco en la salida, con café, iris y pachulí en el corazón, sobre un fondo cálido de ámbar, vainilla, maderas secas, benjuí y ládano.",
     indicadores: [
@@ -3161,7 +3167,7 @@ indicadores: [
     nombre: "Yara Candy - Lattafa",
     genero: "Mujer",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#e86a9a",
     desc: "Una explosión dulce y juvenil: mandarina verde, grosella negra y fresa efervescente en la salida, con gardenia y frutas confitadas en el corazón, sobre un fondo de sándalo, vainilla, almizcle y ámbar.",
     indicadores: [
@@ -3248,7 +3254,7 @@ indicadores: [
     nombre: "Yara Rose - Lattafa",
     genero: "Mujer",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#e8a0b4",
     desc: "Una versión floral y delicada de la línea Yara, con un perfil dulce y femenino.",
     indicadores: [
@@ -3303,7 +3309,7 @@ indicadores: [
     nombre: "Liquid Brun - French Avenue",
     genero: "Hombre",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#7a4a2b",
     desc: "Un ámbar gourmand cálido y refinado: canela, cardamomo, bergamota y flor de azahar en la salida, vainilla Bourbon y elemí en el corazón, sobre un fondo de praliné, almizcle, ambroxan y madera de guayaco.",
     indicadores: [
@@ -3448,7 +3454,7 @@ indicadores: [
     nombre: "Island - Khadlaj",
     genero: "Unisex",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#4fb3bf",
     desc: "Una fragancia de espíritu tropical y veraniego, fresca y fácil de llevar.",
     indicadores: [
@@ -3561,7 +3567,7 @@ indicadores: [
     nombre: "9pm Clásico - Afnan",
     genero: "Hombre",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#2a2438",
     desc: "El original de la línea 9pm: una fragancia ámbar y vainilla, cálida, dulce y sensual, ideal para la noche.",
     indicadores: [
@@ -3706,7 +3712,7 @@ indicadores: [
     nombre: "Amber Oud Gold Edition - Al Haramain",
     genero: "Unisex",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#d4a53a",
     desc: "Una fragancia ámbar frutal y cálida: bergamota y notas verdes en la salida, melón, piña y ámbar en el corazón, sobre un fondo cremoso de vainilla, almizcle y maderas.",
     indicadores: [
@@ -4297,7 +4303,7 @@ indicadores: [
     nombre: "King 100ml - Bharara",
     genero: "Hombre",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#e08a2e",
     desc: "Una fragancia cítrica, frutal y dulce con aire de realeza: naranja, bergamota y limón en la salida, un corazón frutal y un fondo suave de vainilla, almizcle blanco y ámbar.",
     indicadores: [
@@ -5212,7 +5218,7 @@ indicadores: [
     nombre: "Angham - Lattafa",
     genero: "Unisex",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#7a4f8c",
     desc: "Una fragancia de la línea Angham de Lattafa, de perfil dulce y envolvente.",
     indicadores: [
@@ -5270,7 +5276,7 @@ indicadores: [
     nombre: "Bade'e Al Oud Honor & Glory - Lattafa",
     genero: "Unisex",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#b5651d",
     desc: "Una fragancia dulce, cálida y especiada: piña y crème brûlée en la salida, canela, cúrcuma, pimienta negra y benjuí en el corazón, sobre un fondo de vainilla, sándalo, cashmeran y musgo.",
     indicadores: [
@@ -5634,7 +5640,7 @@ indicadores: [
     nombre: "Supremacy Not Only Intense - Afnan",
     genero: "Hombre",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#34483b",
     desc: "Una fragancia frutal y ambarada que combina piña y cítricos con notas aromáticas, musgo y un fondo amaderado.",
     indicadores: [
@@ -7312,7 +7318,7 @@ indicadores: [
   nombre: "Rayhaan Elixir - Rayhaan",
   genero: "Unisex",
   ml: 100,
-  etiqueta: "",
+  etiqueta: "Más vendido",
   color: "#b48b56",
   desc: "Una fragancia oriental envolvente de menta y bergamota, con lavanda y benjuí sobre un fondo cálido, dulce y cremoso de vainilla y haba tonka.",
   indicadores: [
@@ -8303,7 +8309,7 @@ indicadores: [
   "nombre": "Athena - Maison Alhambra",
   "genero": null,
   "ml": null,
-  "etiqueta": "",
+  "etiqueta": "Más vendido",
   "color": "#c8a35c",
   "desc": "Naranja tangerina, pimienta rosa y bergamota abren un corazón de jazmín sambac, ylang-ylang y lirio de los valles. La vainilla se combina con sándalo y pachulí en el fondo.",
   "indicadores": [
@@ -9499,7 +9505,7 @@ indicadores: [
   "nombre": "Como Moiselle - Maison Alhambra",
   "genero": null,
   "ml": 100,
-  "etiqueta": "",
+  "etiqueta": "Más vendido",
   "color": "#d0ae65",
   "desc": "Bergamota, naranja, flor de azahar del naranjo y mandarina dan paso a rosa turca, jazmín, mimosa y ylang-ylang. El fondo reúne pachulí, vetiver, vainilla, almizcle blanco, haba tonka y opopónaco.",
   "indicadores": [
@@ -10079,7 +10085,7 @@ indicadores: [
   "nombre": "Delilah - Maison Alhambra",
   "genero": "Mujer",
   "ml": 100,
-  "etiqueta": "",
+  "etiqueta": "Más vendido",
   "color": "#d5a4b4",
   "desc": "Lichi, ruibarbo y bergamota dan paso a un corazón de rosa turca, peonía y azucena. El fondo reúne almizcle blanco, cachemira y vainilla.",
   "indicadores": [
@@ -11044,7 +11050,7 @@ indicadores: [
   "nombre": "Jean Lowe Immortal - Maison Alhambra",
   "genero": null,
   "ml": 100,
-  "etiqueta": "",
+  "etiqueta": "Más vendido",
   "color": "#d6bd69",
   "desc": "Jengibre, toronja (pomelo) y bergamota en la salida; romero, notas acuáticas, salvia y geranio en el corazón; ambroxan, ámbar y ládano en la base.",
   "indicadores": [
@@ -11190,7 +11196,7 @@ indicadores: [
   "nombre": "Sceptre Malachite - Maison Alhambra",
   "genero": null,
   "ml": 100,
-  "etiqueta": "",
+  "etiqueta": "Más vendido",
   "color": "#164b3c",
   "desc": "Mandarina verde, bergamota y grosellas negras en la salida; notas aromáticas, notas especiadas, lavanda, pimienta rosa y jazmín en el corazón; ámbar, almizcle, notas amaderadas y vetiver en la base.",
   "indicadores": [
@@ -16602,6 +16608,12 @@ function filtrar() {
     );
   }
 
+  // El orden inicial prioriza existencias con precio, dentro de los filtros.
+  // El orden estable conserva el criterio anterior entre perfumes del mismo grupo.
+  if (estado.orden === "destacados") {
+    r.sort((a, b) => Number(tieneStockConPrecio(b)) - Number(tieneStockConPrecio(a)));
+  }
+
   return r;
 }
 
@@ -16798,7 +16810,7 @@ function tarjeta(p, posicion = 99) {
   return `<article class="card" data-id="${p.id}">
     <button class="media" data-abrir style="--c:${p.color}" aria-label="Ver ${esc(p.nombre)}">
       ${imagen(p, 0, false, posicion < 4)}
-      ${p.etiqueta ? `<span class="etiqueta">${esc(p.etiqueta)}</span>` : ""}
+      ${p.etiqueta ? `<span class="etiqueta"${p.etiqueta === "Más vendido" ? ' title="Entre los más vendidos en perfumerías. Referencia externa a Djinn."' : ""}>${esc(p.etiqueta)}</span>` : ""}
       <span class="vista-rapida">Ver detalle</span>
     </button>
     <button class="info" data-abrir>
