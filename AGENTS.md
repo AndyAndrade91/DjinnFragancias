@@ -12,16 +12,15 @@
 
 ## Modelo de negocio y consultas
 
-- La web es un catálogo para explorar fragancias y consultar sus precios por WhatsApp. Mi selección no compra ni reserva productos.
+- La web es un catálogo para explorar fragancias, pedir las que tienen precio o consultar las demás por WhatsApp. Mi selección no confirma compras ni reserva productos.
 - Mostrar stock y precios unitarios públicos únicamente cuando el usuario proporciona cantidades y precios confirmados. Mantener esos datos en `INVENTARIO`, por ID exacto, en pesos uruguayos (UYU).
 - Los perfumes sin cantidad confirmada positiva muestran «Stock a consultar». No inferir existencias por marca, aroma, tamaño o edición, ni inventar precios, descuentos, agotados o urgencia comercial.
 - El stock es informativo: Mi selección no descuenta ni reserva unidades. No automatizar cambios de inventario ni cotizaciones.
 - En el orden inicial del catálogo, priorizar perfumes con cantidad positiva y precio confirmado, siempre respetando los filtros activos. Conservar los órdenes explícitos A–Z y por afinidad.
 - «Más vendido» usa referencias externas por perfume o ventas propias confirmadas expresamente por el usuario, registradas en `docs/mas-vendidos.md`. Los IDs de ventas propias van en `MAS_VENDIDOS_DJINN` para mostrar el origen correcto de la etiqueta. No extenderlo a variantes de una línea ni deducir ventas de los votos de Fragrantica. Soda Pop queda sin etiqueta por indicación del usuario.
 - No agregar checkout automático ni prometer condiciones o tiempos de entrega. Envíos, pagos y otros detalles se coordinan personalmente.
-- Los mensajes de WhatsApp deben ser cortos y naturales y consultar solamente precios; sin enlaces de productos ni preguntas automáticas por disponibilidad, stock, entrega, demoras o pagos.
-- Ejemplo individual: `¡Hola Djinn! ¿Me decís el precio de Khamrah - Lattafa? ¡Gracias!`
-- Ejemplo de selección: `¡Hola Djinn! ¿Me decís el precio de estas fragancias?`, seguido por líneas `• 1 x Nombre - Marca` y `¡Gracias!`.
+- Los mensajes de WhatsApp deben ser cortos y naturales. Con stock y precio confirmado, expresar «Quiero comprar» e incluir cantidad y precio unitario en UYU. Para los perfumes sin precio confirmado, consultar el precio. Un mensaje mixto separa los pedidos de compra de las consultas, sin volver a preguntar precios publicados.
+- Usar la misma lógica en Mi selección, la ficha y el comparador. Conservar las cantidades elegidas y el nombre completo; sin enlaces de productos ni preguntas automáticas por entrega, demoras o pagos. El mensaje expresa intención de compra, no confirma ni descuenta stock.
 - No enviar mensajes reales como parte de las pruebas.
 
 ## Identidad y experiencia

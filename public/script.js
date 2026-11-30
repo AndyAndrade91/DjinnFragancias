@@ -16668,15 +16668,29 @@ function manejarAccion(e, id) {
   return false;
 }
 
-function mensajeConsulta() {
-  const lineas = Object.entries(carrito)
-    .map(([id, n]) => {
-      const p = porId(id);
-      return `• ${n} x ${p.nombre}`;
-    })
-    .join("\n");
+function prepararWhatsApp(entradas) {
+  const compras = [], consultas = [];
+  entradas.forEach(([id, n]) => {
+    const p = porId(id);
+    const linea = `• ${n} x ${p.nombre}`;
+    if (tieneStockConPrecio(p)) {
+      compras.push(`${linea} — ${precioUYU.format(INVENTARIO[p.id].precio)} UYU c/u`);
+    } else {
+      consultas.push(linea);
+    }
+  });
 
-  return `¡Hola ${MARCA}! ¿Me decís el precio de estas fragancias?\n\n${lineas}\n\n¡Gracias!`;
+  const partes = [`¡Hola ${MARCA}!`];
+  if (compras.length) partes.push(`Quiero comprar:\n\n${compras.join("\n")}`);
+  if (consultas.length) partes.push(`${compras.length ? "También quisiera consultar el precio de:" : "¿Me decís el precio de estas fragancias?"}\n\n${consultas.join("\n")}`);
+  partes.push("¡Gracias!");
+
+  return {
+    mensaje: partes.join("\n\n"),
+    accion: compras.length
+      ? (consultas.length ? "Comprar y consultar por WhatsApp" : "Comprar por WhatsApp")
+      : "Consultar precios por WhatsApp",
+  };
 }
 
 function renderCarrito() {
@@ -16703,11 +16717,10 @@ function renderCarrito() {
         .join("");
 
   if (!vacio) {
-    const msg = mensajeConsulta();
-
+    const pedido = prepararWhatsApp(Object.entries(carrito));
     const a = $("#pedir");
-
-    a.href = waLink(msg);
+    a.href = waLink(pedido.mensaje);
+    a.textContent = pedido.accion;
   }
 }
 
@@ -17145,10 +17158,12 @@ function abrir(id, desdeEnlace = false) {
 
   $("#f-desc").textContent = p.desc;
 
-  // Consulta sencilla: solamente el nombre del perfume y su precio.
-  $("#f-wa").href = waLink(
-    `¡Hola ${MARCA}! ¿Me decís el precio de ${p.nombre}? ¡Gracias!`,
-  );
+  const pedido = prepararWhatsApp([[p.id, 1]]);
+  $("#f-wa").href = waLink(pedido.mensaje);
+  $("#f-wa").textContent = pedido.accion;
+  $("#ficha .consulta-disponibilidad").textContent = tieneStockConPrecio(p)
+    ? "Coordiná tu compra por WhatsApp. Agregarlo a tu selección no reserva el perfume."
+    : "Precio y disponibilidad a confirmar por WhatsApp. Agregarlo a tu selección no reserva el perfume.";
 
   $("#f-accion").innerHTML = accionHTML(p);
   $("#f-comparar").setAttribute("aria-pressed", comparando.includes(p.id));
@@ -17812,6 +17827,7 @@ function mostrarComparacion() {
   if (comparando.length !== 2) return;
   const [a, b] = comparando.map(porId);
   const comun = enComun(a, b);
+  const pedido = prepararWhatsApp([[a.id, 1], [b.id, 1]]);
   $("#comparar-cuerpo").innerHTML =
     `<p class="experiencia-sub">Comparación basada en acordes principales y preferencias de uso.</p>
     <div class="comparacion-grid">${[a, b]
@@ -17834,7 +17850,7 @@ function mostrarComparacion() {
       )
       .join("")}</div>
     <p class="comparacion-comun">${comun.length ? `<strong>En común:</strong> ${esc(comun.join(", "))}.` : "Tienen perfiles aromáticos distintos, según los acordes principales."}</p>
-    <a class="cta comp-whatsapp" href="${esc(waLink(`¡Hola ${MARCA}! ¿Me decís el precio de estas dos fragancias?\n\n• ${a.nombre}\n• ${b.nombre}\n\n¡Gracias!`))}" target="_blank" rel="noopener">Consultar ambos por WhatsApp →</a>`;
+    <a class="cta comp-whatsapp" href="${esc(waLink(pedido.mensaje))}" target="_blank" rel="noopener">${pedido.accion} →</a>`;
   mostrarDialog(compararDialog);
 }
 $("#comparar-cuerpo").addEventListener("click", (e) => {
