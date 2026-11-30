@@ -227,7 +227,7 @@ const PERFUMES = [
     nombre: "Fakhar Rose - Lattafa",
     genero: "Mujer",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#e08aa3",
     desc: "Una fragancia floral de salida afrutada, con un corazón de flores blancas, rosa y peonía y un fondo suave de vainilla, almizcle blanco y sándalo.",
     indicadores: [
@@ -281,7 +281,7 @@ const PERFUMES = [
     nombre: "Fakhar Extrait Gold - Lattafa",
     genero: "Unisex",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#c58a2e",
     desc: "Una fragancia cálida y luminosa de la línea Fakhar, con un fondo ambarado y amaderado.",
     indicadores: [
@@ -425,7 +425,7 @@ const PERFUMES = [
     nombre: "Hawas Fire - Rasasi",
     genero: "Hombre",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#c73527",
     desc: "Una fragancia intensa y llamativa, pensada para quienes buscan destacar con una presencia marcada.",
     indicadores: [
@@ -1333,7 +1333,7 @@ indicadores: [
     nombre: "Odyssey Homme White - Armaf",
     genero: "Hombre",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#ffffff",
     desc: "Una frescura luminosa y sofisticada: cítricos y notas aromáticas se unen a un corazón especiado y un fondo amaderado, limpio y ligeramente dulce.",
     indicadores: [
@@ -1361,7 +1361,7 @@ indicadores: [
     nombre: "Odyssey Aqua - Armaf",
     genero: "Hombre",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#5f9913",
     desc: "Una ráfaga de frescura: cítricos jugosos y notas acuáticas se combinan con acordes aromáticos y un fondo amaderado limpio y elegante.",
     indicadores: [
@@ -1474,7 +1474,7 @@ indicadores: [
     nombre: "Odyssey Mega - Armaf",
     genero: "Hombre",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#6fae91",
     desc: "Una salida fresca y energética: limón, naranja, bergamota, jengibre y menta se unen a una piña jugosa y un corazón aromático sobre un fondo de cedro, vetiver y haba tonka.",
     indicadores: [
@@ -1554,7 +1554,7 @@ indicadores: [
     nombre: "Odyssey Mandarin Sky Elixir - Armaf",
     genero: "Hombre",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#c88b38",
     desc: "Una versión más intensa y magnética: mandarina y naranja se encuentran con azafrán y especias, mientras el caramelo y el haba tonka descansan sobre un fondo de vetiver, cedro y ambroxán.",
     indicadores: [
@@ -2080,7 +2080,7 @@ indicadores: [
     nombre: "Club de Nuit Woman - Armaf",
     genero: "Mujer",
     ml: 105,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#d8a0a7",
     desc: "Una fragancia floral y frutal femenina que combina naranja, bergamota, pomelo y durazno en la salida, con rosa, jazmín, geranio y lichi en el corazón, sobre un fondo de pachulí, almizcle, vainilla y vetiver.",
     indicadores: [
@@ -2109,7 +2109,7 @@ indicadores: [
     nombre: "Club de Nuit Untold - Armaf",
     genero: "Unisex",
     ml: 105,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#8b1238",
     desc: "Una fragancia profunda y envolvente que abre con azafrán y jazmín, evoluciona hacia un corazón de amberwood y ámbar gris, y termina sobre un fondo de resina de abeto y cedro.",
     indicadores: [
@@ -2137,7 +2137,7 @@ indicadores: [
     nombre: "Club de Nuit Sillage - Armaf",
     genero: "Unisex",
     ml: 105,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#c7cbd0",
     desc: "Una fragancia fresca y elegante que combina bergamota, limón, lima, jengibre, grosella negra y hojas de violeta, con un corazón floral de jazmín, iris y rosa, sobre un fondo de sándalo, cedro, almizcle y ambroxan.",
     indicadores: [
@@ -2166,7 +2166,7 @@ indicadores: [
     nombre: "Club de Nuit Milestone - Armaf",
     genero: "Unisex",
     ml: 105,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#b9b0a0",
     desc: "Una fragancia fresca de inspiración marina que combina bergamota, frutos rojos y acordes marinos, con violeta, sándalo y madera blanca en el corazón, sobre una base de vetiver, almizcle y ambroxan.",
     indicadores: [
@@ -2223,7 +2223,7 @@ indicadores: [
     nombre: "Club de Nuit Impériale - Armaf",
     genero: "Mujer",
     ml: 105,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#e8d9b6",
     desc: "Una fragancia floral y amaderada con lichi, bergamota y nuez moscada en la salida; rosa turca, peonía, almizcle y vainilla en el corazón; y una base de cashmeran, cedro, incienso y vetiver.",
     indicadores: [
@@ -2252,7 +2252,7 @@ indicadores: [
     nombre: "Club de Nuit Blue Iconic - Armaf",
     genero: "Hombre",
     ml: 105,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#173b72",
     desc: "Una fragancia masculina fresca y especiada con pomelo, limón, menta, pimienta rosa y cilantro en la salida, jengibre, melón, jazmín y nuez moscada en el corazón, y un fondo de sándalo, ámbar, incienso, maderas, cedro, pachulí y ládano.",
     indicadores: [
@@ -2281,7 +2281,7 @@ indicadores: [
     nombre: "Club de Nuit Urban Elixir - Armaf",
     genero: "Hombre",
     ml: 105,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#25252b",
     desc: "Una fragancia masculina intensa y sofisticada que combina bergamota, pimienta rosa, flor de azahar y jazmín, con lavanda, tagetes, geranio, vetiver, elemí y azafrán, sobre un fondo de ambroxan, ámbar, pachulí, cedro y ládano.",
     indicadores: [
@@ -2310,7 +2310,7 @@ indicadores: [
     nombre: "Club de Nuit Intense Man Extrait - Armaf",
     genero: "Hombre",
     ml: 70,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#181818",
     desc: "Una versión concentrada y potente del clásico Club de Nuit Intense Man, con piña, limón, bergamota, grosella negra y manzana en la salida, abedul, rosa y jazmín en el corazón, y pachulí, vainilla, ámbar gris y almizcle en el fondo.",
     indicadores: [
@@ -2339,7 +2339,7 @@ indicadores: [
     nombre: "Club de Nuit Intense Overdose - Armaf",
     genero: "Hombre",
     ml: 105,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#252525",
     desc: "Una interpretación más intensa del ADN de Club de Nuit Intense Man, con bergamota, mandarina, piña y cristales azules en la salida, vainilla, musgo de roble y ciruela en el corazón, sobre un fondo de pachulí, haba tonka y notas blancas empolvadas.",
     indicadores: [
@@ -2397,7 +2397,7 @@ indicadores: [
     nombre: "Club de Nuit Precieux IV - Armaf",
     genero: "Mujer",
     ml: 55,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#d4af75",
     desc: "Una fragancia floral y gourmand que abre con bergamota, manzana y sal marina, continúa con ylang-ylang, jazmín, azucena blanca y frutos rojos, y termina con crema batida, vainilla, haba tonka, almizcle y pachulí.",
     indicadores: [
@@ -2569,7 +2569,7 @@ indicadores: [
     nombre: "Club de Nuit Bling - Armaf",
     genero: "Unisex",
     ml: 105,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#c9c9c9",
     desc: "Una fragancia moderna y luminosa que abre con cítricos, evoluciona hacia un corazón de Flower Prism y Stardust, y termina con vainilla y Velvet Wood, aportando un carácter elegante y brillante.",
     indicadores: [
@@ -2622,7 +2622,7 @@ indicadores: [
     nombre: "Club de Nuit Elite - Armaf",
     genero: "Unisex",
     ml: 105,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#70816d",
     desc: "Una fragancia cítrica y aromática que abre con té verde, bergamota, manzana y pimientas, continúa con rosa centifolia, geranio y grosella negra, y termina con vetiver, ámbar, cedro, almizcle y cashmeran.",
     indicadores: [
@@ -2651,7 +2651,7 @@ indicadores: [
     nombre: "Club de Nuit Précieux I - Armaf",
     genero: "Unisex",
     ml: 55,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#d1b06a",
     desc: "Una fragancia oriental amaderada que combina piña, limón, bergamota, caramelo, pera y pimientas en la salida, con musgo de roble, madera blanca, jazmín, lirio de los valles y anís en el corazón, sobre una base de ambroxan, almizcle blanco, cedro, pachulí, cuero, ámbar y vainilla.",
     indicadores: [
@@ -2767,7 +2767,7 @@ indicadores: [
     nombre: "Asad Bourbon - Lattafa",
     genero: "Hombre",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#5a3827",
     desc: "Una fragancia cálida y gourmand que combina pimienta rosa, lavanda y ciruela mirabel en la salida, con cacao, davana y nuez moscada en el corazón, sobre un fondo de vainilla Bourbon, vetiver y ámbar.",
     indicadores: [
@@ -3281,7 +3281,7 @@ indicadores: [
     nombre: "Yara Tous - Lattafa",
     genero: "Mujer",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#f0a850",
     desc: "Una fragancia tropical, floral y cremosa: coco, mango y maracuyá en la salida, jazmín, heliotropo y flor de azahar en el corazón, sobre un fondo de cashmeran, vainilla y almizcle.",
     indicadores: [
@@ -3367,7 +3367,7 @@ indicadores: [
     nombre: "Vulcan Feu - French Avenue",
     genero: "Unisex",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#d9532b",
     desc: "Una fragancia intensa, frutal y especiada: mango, jengibre, limón y frutos rojos en la salida, cumarina, jazmín y cedro en el corazón, sobre un fondo de almizcle, ámbar, oud y cipriol.",
     indicadores: [
@@ -3512,7 +3512,7 @@ indicadores: [
     nombre: "9am Dive - Afnan",
     genero: "Unisex",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#3a9ec2",
     desc: "Una fragancia aromática y acuática: menta, limón, grosella negra y pimienta rosa en la salida, con manzana, incienso y cedro en el corazón.",
     indicadores: [
@@ -3596,7 +3596,7 @@ indicadores: [
     nombre: "9pm Elixir - Afnan",
     genero: "Hombre",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#6b2c3e",
     desc: "Una versión más intensa y sensual de 9pm, oriental y especiada, con mucha presencia.",
     indicadores: [
@@ -3683,7 +3683,7 @@ indicadores: [
     nombre: "9pm Rebel - Afnan",
     genero: "Unisex",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#c2412d",
     desc: "Una versión moderna y atrevida de 9pm, frutal y amaderada, con mandarina, piña y manzana verde.",
     indicadores: [
@@ -4994,7 +4994,7 @@ indicadores: [
     nombre: "Amber Rouge - Orientica",
     genero: "Unisex",
     ml: 80,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#a8322d",
     desc: "Una fragancia ambarada, especiada y amaderada: azafrán y jazmín en la salida, madera de ámbar y ámbar gris en el corazón, sobre un fondo de cedro y resina de abeto.",
     indicadores: [
@@ -5021,7 +5021,7 @@ indicadores: [
     nombre: "Royal Amber - Orientica",
     genero: "Unisex",
     ml: 80,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#d9a23a",
     desc: "Una fragancia fresca, frutal y cálida: bergamota y notas verdes en la salida, melón, piña y ámbar en el corazón, sobre un fondo de almizcle, maderas suaves y vainilla cremosa.",
     indicadores: [
@@ -5413,7 +5413,7 @@ indicadores: [
     nombre: "Hayaati Negro - Lattafa",
     genero: "Hombre",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#161616",
     desc: "Una versión oscura e intensa de la línea Hayaati de Lattafa.",
     indicadores: [
@@ -6081,7 +6081,7 @@ indicadores: [
   nombre: "Aquatica - Rayhaan",
   genero: "Hombre",
   ml: 100,
-  etiqueta: "",
+  etiqueta: "Más vendido",
   color: "#35b9cb",
   desc: "Una fragancia cítrica y tropical que combina lima, leche de coco y mandarina con caña de azúcar, ron, almizcle y haba tonka.",
   indicadores: [
@@ -6597,7 +6597,7 @@ indicadores: [
   nombre: "Lion - Rayhaan",
   genero: "Hombre",
   ml: 100,
-  etiqueta: "",
+  etiqueta: "Más vendido",
   color: "#c9933d",
   desc: "Una fragancia aromática y dulce de lavanda, pera y menta, con canela, esclarea y un fondo cálido de vainilla, ámbar y cedro.",
   indicadores: [
@@ -6822,7 +6822,7 @@ indicadores: [
   nombre: "Pacific Aura - Rayhaan",
   genero: "Hombre",
   ml: 100,
-  etiqueta: "",
+  etiqueta: "Más vendido",
   color: "#3785aa",
   desc: "Una fragancia cítrica y aromática de mandarina, cidra, menta y grosellas negras, con albahaca, rosa y un fondo de higo, ambroxan y ámbar.",
   indicadores: [
@@ -7421,7 +7421,7 @@ indicadores: [
   "nombre": "Afro Leather - Maison Alhambra",
   "genero": "Unisex",
   "ml": 80,
-  "etiqueta": "",
+  "etiqueta": "Más vendido",
   "color": "#aa8845",
   "desc": "Cardamomo, cuero y geranio se mezclan con pachulí, comino y vetiver, sobre un fondo de oud, almizcle, bergamota y geranio.",
   "indicadores": [
@@ -9043,7 +9043,7 @@ indicadores: [
   "nombre": "Berlinetta - Maison Alhambra",
   "genero": null,
   "ml": 100,
-  "etiqueta": "",
+  "etiqueta": "Más vendido",
   "color": "#d2b969",
   "desc": "Ciruela y durazno dan paso a un corazón de violeta y peonía. El fondo reúne cuero, pachulí, almizcle y vainilla.",
   "indicadores": [
@@ -10766,7 +10766,7 @@ indicadores: [
   "nombre": "Glacier Bella - Maison Alhambra",
   "genero": null,
   "ml": null,
-  "etiqueta": "",
+  "etiqueta": "Más vendido",
   "color": "#b8cfa2",
   "desc": "Una composición de pera verde, vaina de vainilla y bergamota.",
   "indicadores": [
@@ -10823,7 +10823,7 @@ indicadores: [
   "nombre": "Glacier Bold - Maison Alhambra",
   "genero": null,
   "ml": 100,
-  "etiqueta": "",
+  "etiqueta": "Más vendido",
   "color": "#315b57",
   "desc": "Una composición de coco, haba tonka y bergamota.",
   "indicadores": [
@@ -10896,7 +10896,7 @@ indicadores: [
   "nombre": "Glacier Le Noir - Maison Alhambra",
   "genero": null,
   "ml": 100,
-  "etiqueta": "",
+  "etiqueta": "Más vendido",
   "color": "#272625",
   "desc": "Una composición de cardamomo, vainilla, lavanda e iris.",
   "indicadores": [
@@ -12065,7 +12065,7 @@ indicadores: [
   "nombre": "Infini Rose - Maison Alhambra",
   "genero": null,
   "ml": null,
-  "etiqueta": "",
+  "etiqueta": "Más vendido",
   "color": "#c4aa76",
   "desc": "Perfil aromático con acordes de rosas, florales, ámbar, cítrico.",
   "indicadores": [
@@ -14001,7 +14001,7 @@ indicadores: [
   "nombre": "Your Touch - Maison Alhambra",
   "genero": null,
   "ml": null,
-  "etiqueta": "",
+  "etiqueta": "Más vendido",
   "color": "#c4aa76",
   "desc": "Perfil aromático con acordes de cálido especiado, amaderado, aromático, avainillado.",
   "indicadores": [
@@ -14441,7 +14441,7 @@ indicadores: [
   "nombre": "Léonie Intense - Maison Alhambra",
   "genero": null,
   "ml": null,
-  "etiqueta": "",
+  "etiqueta": "Más vendido",
   "color": "#c4aa76",
   "desc": "Perfil aromático con acordes de floral blanco, avainillado, cítrico, lavanda.",
   "indicadores": [

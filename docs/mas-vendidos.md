@@ -1,6 +1,6 @@
 # Etiquetas «Más vendido»
 
-Revisión: 30 de noviembre de 2026. Selección de 25 perfumes presentes en el catálogo, basada en búsquedas web y listados de más vendidos de marcas y perfumerías. Son referencias comerciales externas, no un ranking mundial ni estadísticas de ventas de Djinn. Los votos y las reseñas de Fragrantica no se usan como ventas.
+Revisión ampliada: 30 de noviembre de 2026. Selección de 65 perfumes presentes en el catálogo, basada en búsquedas web y listados de más vendidos de marcas y perfumerías. Son referencias comerciales externas, no un ranking mundial ni estadísticas de ventas de Djinn. Los votos y las reseñas de Fragrantica no se usan como ventas.
 
 | Perfumes del catálogo | Referencia |
 | --- | --- |
@@ -19,10 +19,29 @@ Revisión: 30 de noviembre de 2026. Selección de 25 perfumes presentes en el ca
 | King 100 ml de Bharara | [Cologne.com: Bharara King, señalado como Best Seller](https://www.cologne.com/products/bharara-king-cologne-by-bharara-beauty-30993) |
 | Jean Lowe Immortal, Sceptre Malachite, Delilah, Como Moiselle y Athena | [Maison Alhambra USA: Best Seller](https://maisonalhambra-usa.com/collections/best-seller?view=boost-pfs-original) |
 
+## Ampliación: 40 perfumes adicionales
+
+| Perfumes del catálogo | Referencia |
+| --- | --- |
+| Club de Nuit Urban Elixir, Untold, Sillage, Blue Iconic, Imperiale, Woman, Intense Overdose, Élite, Précieux I, Précieux IV y Bling; Odyssey Mega, Aqua, Homme White y Mandarin Sky Elixir | [Armaf UK: Best Seller](https://armaf.uk/collections/best-seller). Urban Elixir también fue indicado expresamente por el usuario y figura en [Armaf UAE](https://www.armaf.ae/collections/bestseller). Se comprueba la variante concreta. |
+| Club de Nuit Milestone e Intense Man Extrait | [Armaf UAE: Bestsellers](https://www.armaf.ae/collections/bestseller), que distingue Extrait y los tamaños de Milestone. No se modifican tamaños del catálogo. |
+| Asad Bourbon y Yara Tous | [FragranceX: Lattafa Top Sellers](https://www.fragrancex.com/products/lattafa/?departments%5B0%5D=Top+Sellers) |
+| Fakhar Rose (Women) y Fakhar Extrait Gold | [Lattafa Parfum Europe: Bestsellers](https://lattafaparfum.eu/fr-fr/collections/bestsellers), con Fakhar Women y Fakhar Gold Extrait explícitos. |
+| Hayaati Negro (original) | [Distribuidor Lattafa Malaysia: Best Sellers](https://lattafa-distributor-malaysia.com/best-sellers), Hayaati original; no Hayaati Al Maleky. |
+| 9am Dive y 9pm Elixir | [Afnan US: Best Seller](https://us.afnan.com/collections/bestseller) |
+| 9pm Rebel | [Afnan Austria: Bestseller](https://at.afnan.com/collections/best-sellers) |
+| Amber Rouge y Royal Amber | [Orientica oficial: Best Sellers](https://www.orienticaperfumes.com/en-us), sección de la página principal. |
+| Aquatica, Pacific Aura y Lion | [Rayhaan Europe: Best Sellers](https://rayhaanperfumes.eu/), sección de seis perfumes identificados como Best Seller; Elixir ya estaba marcado. |
+| Vulcan Feu | [Hana Fragrance: Vulcan Feu](https://hanafragrance.com/products/french-avenue-vulcan-feu-edp), identificado como Best-Seller on Shopee. |
+| Hawas Fire | [Rasasi UAE: Best Seller](https://rasasistore.com/collections/best-seller), perfume individual de la colección. |
+| Your Touch, Glacier Bold, Glacier Le Noir, Afro Leather, Berlinetta, Glacier Bella, Infini Rose y Léonie Intense | [Maison Alhambra USA: Best Seller](https://maisonalhambra-usa.com/collections/best-seller?view=boost-pfs-original), productos con etiqueta explícita Best Seller. Se excluyen los que solo dicen Hot o aparecen como recomendación. |
+
+La ampliación revisa más perfumes de forma individual; no aplica la etiqueta a una marca o colección completa.
+
 ## Aplicación
 
 - Se actualiza únicamente `etiqueta` en los IDs verificados. Se conservan las etiquetas «Nuevo» existentes y el resto de los datos del catálogo.
-- No se transmite la etiqueta a flankers, ediciones especiales o perfumes de nombre parecido. Por ejemplo, Liquid Brun Limited Edition y las variantes de Mandarin Sky quedan sin esta etiqueta.
+- No se transmite automáticamente la etiqueta a flankers, ediciones especiales o perfumes de nombre parecido. Cada variante agregada tiene referencia propia. Liquid Brun Limited Edition, Mandarin Sky Vintage y Spectra Blue Edition siguen sin esta etiqueta.
 - Odyssey Soda Pop queda sin etiqueta por indicación del usuario, aunque algunas tiendas lo incluyan en sus colecciones comerciales de más vendidos.
 - La etiqueta incluye una aclaración al pasar el cursor sobre su referencia a perfumerías externas.
 - No se importan precios ni existencias de estas fuentes. El inventario y los precios de Djinn siguen siendo exclusivamente los confirmados por el usuario.
