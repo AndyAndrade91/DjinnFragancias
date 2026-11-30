@@ -11965,11 +11965,11 @@ indicadores: [
 {
   "id": "reyna",
   "nombre": "Reyna - Maison Alhambra",
-  "genero": null,
-  "ml": null,
+  "genero": "Mujer",
+  "ml": 100,
   "etiqueta": "",
-  "color": "#c4aa76",
-  "desc": "Perfil aromático con acordes de dulce, cítrico, afrutados, floral blanco.",
+  "color": "#b94665",
+  "desc": "Mandarina, bergamota y toronja (pomelo) en la salida; frambuesa, flor de azahar del naranjo y grosellas negras en el corazón; malvavisco (bombón), crema batida, almizcle y almizcle ambreta en la base.",
   "indicadores": [
     [
       "Invierno",
@@ -12025,8 +12025,7 @@ indicadores: [
       "Avainillado",
       45
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "infini-rose",
