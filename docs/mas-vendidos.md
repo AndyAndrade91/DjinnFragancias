@@ -1,6 +1,6 @@
 # Etiquetas «Más vendido»
 
-Revisión ampliada: 30 de noviembre de 2026. Selección de 65 perfumes presentes en el catálogo, basada en búsquedas web y listados de más vendidos de marcas y perfumerías. Son referencias comerciales externas, no un ranking mundial ni estadísticas de ventas de Djinn. Los votos y las reseñas de Fragrantica no se usan como ventas.
+Revisión ampliada: 30 de noviembre de 2026. Selección de 68 perfumes presentes en el catálogo: 65 basados en búsquedas web y listados de más vendidos de marcas y perfumerías, y 3 confirmados por el usuario según ventas propias de Djinn. Las referencias externas no son un ranking mundial ni estadísticas de ventas de Djinn. Los votos y las reseñas de Fragrantica no se usan como ventas.
 
 | Perfumes del catálogo | Referencia |
 | --- | --- |
@@ -38,12 +38,16 @@ Revisión ampliada: 30 de noviembre de 2026. Selección de 65 perfumes presentes
 
 La ampliación revisa más perfumes de forma individual; no aplica la etiqueta a una marca o colección completa.
 
+## Ventas propias confirmadas por el usuario
+
+El 30 de noviembre de 2026, el usuario confirmó que vende mucho Hawas Tropical, Hawas Verde y Hawas Malibu. Los tres llevan «Más vendido» y su aclaración indica ventas de Djinn (`MAS_VENDIDOS_DJINN`). Esto no informa cantidad disponible ni precio; los tres conservan «Stock a consultar».
+
 ## Aplicación
 
 - Se actualiza únicamente `etiqueta` en los IDs verificados. Se conservan las etiquetas «Nuevo» existentes y el resto de los datos del catálogo.
 - No se transmite automáticamente la etiqueta a flankers, ediciones especiales o perfumes de nombre parecido. Cada variante agregada tiene referencia propia. Liquid Brun Limited Edition, Mandarin Sky Vintage y Spectra Blue Edition siguen sin esta etiqueta.
 - Odyssey Soda Pop queda sin etiqueta por indicación del usuario, aunque algunas tiendas lo incluyan en sus colecciones comerciales de más vendidos.
-- La etiqueta incluye una aclaración al pasar el cursor sobre su referencia a perfumerías externas.
+- La etiqueta incluye una aclaración al pasar el cursor que distingue las referencias externas de las ventas propias confirmadas por el usuario.
 - No se importan precios ni existencias de estas fuentes. El inventario y los precios de Djinn siguen siendo exclusivamente los confirmados por el usuario.
 - El orden inicial «En stock primero» prioriza cantidad positiva y precio confirmado después de aplicar los filtros. Conserva el orden previo dentro de cada grupo; A–Z y afinidad siguen siendo elecciones independientes.
 

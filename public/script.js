@@ -28,6 +28,8 @@ const INVENTARIO = {
   "fakhar-black": { cantidad: 1, precio: 2150 },
   "hawas-ice": { cantidad: 1, precio: 2580 },
 };
+// Ventas propias confirmadas por el usuario; fuentes en docs/mas-vendidos.md.
+const MAS_VENDIDOS_DJINN = new Set(["hawas-tropical", "hawas-verde", "hawas-malibu"]);
 const precioUYU = new Intl.NumberFormat("es-UY", {
   style: "currency", currency: "UYU", minimumFractionDigits: 0, maximumFractionDigits: 2,
 });
@@ -338,7 +340,7 @@ const PERFUMES = [
     nombre: "Hawas Tropical - Rasasi",
     genero: "Unisex",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#e7a84b",
     desc: "Una fragancia vibrante y tropical, ideal para quienes buscan un aroma alegre, fresco y lleno de energía.",
     indicadores: [
@@ -367,7 +369,7 @@ const PERFUMES = [
     nombre: "Hawas Verde - Rasasi",
     genero: "Hombre",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#38734b",
     desc: "Una propuesta fresca y verde, con un carácter natural y moderno para acompañarte durante el día.",
     indicadores: [
@@ -680,7 +682,7 @@ const PERFUMES = [
     nombre: "Hawas Malibu - Rasasi",
     genero: "Unisex",
     ml: 100,
-    etiqueta: "",
+    etiqueta: "Más vendido",
     color: "#ed9d63",
     desc: "Una fragancia de espíritu veraniego, ideal para acompañar salidas, vacaciones y días cálidos.",
     indicadores: [
@@ -16807,10 +16809,13 @@ const tipoInterno = (p) =>
 const tipoHTML = (p) => `<span class="tipo">${tipoInterno(p)}</span>`;
 
 function tarjeta(p, posicion = 99) {
+  const origenEtiqueta = MAS_VENDIDOS_DJINN.has(p.id)
+    ? "Entre los más vendidos de Djinn."
+    : "Entre los más vendidos en perfumerías. Referencia externa a Djinn.";
   return `<article class="card" data-id="${p.id}">
     <button class="media" data-abrir style="--c:${p.color}" aria-label="Ver ${esc(p.nombre)}">
       ${imagen(p, 0, false, posicion < 4)}
-      ${p.etiqueta ? `<span class="etiqueta"${p.etiqueta === "Más vendido" ? ' title="Entre los más vendidos en perfumerías. Referencia externa a Djinn."' : ""}>${esc(p.etiqueta)}</span>` : ""}
+      ${p.etiqueta ? `<span class="etiqueta"${p.etiqueta === "Más vendido" ? ` title="${origenEtiqueta}"` : ""}>${esc(p.etiqueta)}</span>` : ""}
       <span class="vista-rapida">Ver detalle</span>
     </button>
     <button class="info" data-abrir>
