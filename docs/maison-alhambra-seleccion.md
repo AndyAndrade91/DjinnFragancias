@@ -3,8 +3,8 @@
 Lista de 100 perfumes indicada por el usuario. Se incorporan los 61 del archivo `maison_alhambra_61_nuevos_populares.txt`, Hercules y Jean Lowe Fantasme (con sus datos enviados por separado). Los 37 restantes ya tenían tarjeta.
 
 - **114 Maison Alhambra**: los 100 seleccionados y 14 extras con fotos hechas.
-- **67** tienen foto de producto y lámina de notas listas: 53 de los 100 y los 14 extras.
-- **47** seleccionados esperan fotos.
+- **71** tienen foto de producto y lámina de notas listas: 57 de los 100 y los 14 extras.
+- **43** seleccionados esperan fotos.
 - **48** tarjetas anteriores sin foto y fuera de la selección se retiran.
 - Las tarjetas conservadas, sus IDs y todas las fotos existentes se mantienen.
 
@@ -41,12 +41,12 @@ La comparación y la deduplicación de recomendaciones distinguen la marca para 
 | 22 | Infini Rose | Listas |
 | 23 | Athena | Listas |
 | 24 | Kismet for Men | Listas |
-| 25 | Kismet for Women | Pendientes |
+| 25 | Kismet for Women | Listas |
 | 26 | Dark Door Intense | Listas |
 | 27 | Amber & Leather | Listas |
-| 28 | Jean Lowe Noir | Pendientes |
-| 29 | Perseus | Pendientes |
-| 30 | Tabac | Pendientes |
+| 28 | Jean Lowe Noir | Listas |
+| 29 | Perseus | Listas |
+| 30 | Tabac | Listas |
 | 31 | Sceptre Bronzite | Pendientes |
 | 32 | Glacier Bold | Listas |
 | 33 | Jorge di Profumo | Pendientes |

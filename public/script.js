@@ -12283,8 +12283,7 @@ indicadores: [
       "Lactónico",
       54
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "jean-lowe-noir",
@@ -12357,8 +12356,7 @@ indicadores: [
       "Dulce",
       44
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "perseus",
@@ -12435,8 +12433,7 @@ indicadores: [
       "Amaderado",
       54
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "tabac",
@@ -12509,8 +12506,7 @@ indicadores: [
       "Florales",
       45
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "sceptre-bronzite",
