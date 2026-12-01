@@ -13163,8 +13163,7 @@ indicadores: [
       "Fresco especiado",
       46
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "montaigne-coco",
@@ -13241,8 +13240,7 @@ indicadores: [
       "Tropical",
       47
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "salvo-elixir",
@@ -13319,8 +13317,7 @@ indicadores: [
       "Iris",
       47
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "infini-musk",
@@ -13397,8 +13394,7 @@ indicadores: [
       "Fresco especiado",
       51
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "leonie",

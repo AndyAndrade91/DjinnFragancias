@@ -3,8 +3,8 @@
 Lista de 100 perfumes indicada por el usuario. Se incorporan los 61 del archivo `maison_alhambra_61_nuevos_populares.txt`, Hercules y Jean Lowe Fantasme (con sus datos enviados por separado). Los 37 restantes ya tenían tarjeta.
 
 - **114 Maison Alhambra**: los 100 seleccionados y 14 extras con fotos hechas.
-- **79** tienen foto de producto y lámina de notas listas: 65 de los 100 y los 14 extras.
-- **35** seleccionados esperan fotos.
+- **83** tienen foto de producto y lámina de notas listas: 69 de los 100 y los 14 extras.
+- **31** seleccionados esperan fotos.
 - **48** tarjetas anteriores sin foto y fuera de la selección se retiran.
 - Las tarjetas conservadas, sus IDs y todas las fotos existentes se mantienen.
 
@@ -61,15 +61,15 @@ La comparación y la deduplicación de recomendaciones distinguen la marca para 
 | 42 | Megara | Listas |
 | 43 | Jean Lowe Ombre | Listas |
 | 44 | Afro Leather | Listas |
-| 45 | Philos Pura | Pendientes |
+| 45 | Philos Pura | Listas |
 | 46 | Cassius | Listas |
 | 47 | Chants Tenderina | Listas |
 | 48 | Berlinetta | Listas |
-| 49 | Montaigne Coco | Pendientes |
-| 50 | Salvo Elixir | Pendientes |
+| 49 | Montaigne Coco | Listas |
+| 50 | Salvo Elixir | Listas |
 | 51 | Eternal Touch | Listas |
 | 52 | Glacier Bella | Listas |
-| 53 | Infini Musk | Pendientes |
+| 53 | Infini Musk | Listas |
 | 54 | Léonie | Pendientes |
 | 55 | Pacific Blue | Pendientes |
 | 56 | Sensual Vanilla | Pendientes |
