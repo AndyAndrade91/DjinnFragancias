@@ -13471,8 +13471,7 @@ indicadores: [
       "Amaderado",
       50
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "pacific-blue",
@@ -13529,8 +13528,7 @@ indicadores: [
       "Fresco",
       45
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "sensual-vanilla",
@@ -13603,12 +13601,11 @@ indicadores: [
       "Balsámico",
       44
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "victorioso-victory",
-  "nombre": "Victorioso Victory - Maison Alhambra",
+  "nombre": "Victorioso Nero (Victory) - Maison Alhambra",
   "genero": null,
   "ml": null,
   "etiqueta": "",
@@ -13673,8 +13670,7 @@ indicadores: [
       "Especiado suave",
       46
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "yeah-parfum",

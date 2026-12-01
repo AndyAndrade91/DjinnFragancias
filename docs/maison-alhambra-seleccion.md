@@ -3,8 +3,8 @@
 Lista de 100 perfumes indicada por el usuario. Se incorporan los 61 del archivo `maison_alhambra_61_nuevos_populares.txt`, Hercules y Jean Lowe Fantasme (con sus datos enviados por separado). Los 37 restantes ya tenían tarjeta.
 
 - **114 Maison Alhambra**: los 100 seleccionados y 14 extras con fotos hechas.
-- **83** tienen foto de producto y lámina de notas listas: 69 de los 100 y los 14 extras.
-- **31** seleccionados esperan fotos.
+- **87** tienen foto de producto y lámina de notas listas: 73 de los 100 y los 14 extras.
+- **27** seleccionados esperan fotos.
 - **48** tarjetas anteriores sin foto y fuera de la selección se retiran.
 - Las tarjetas conservadas, sus IDs y todas las fotos existentes se mantienen.
 
@@ -70,11 +70,11 @@ La comparación y la deduplicación de recomendaciones distinguen la marca para 
 | 51 | Eternal Touch | Listas |
 | 52 | Glacier Bella | Listas |
 | 53 | Infini Musk | Listas |
-| 54 | Léonie | Pendientes |
-| 55 | Pacific Blue | Pendientes |
-| 56 | Sensual Vanilla | Pendientes |
+| 54 | Léonie | Listas |
+| 55 | Pacific Blue | Listas |
+| 56 | Sensual Vanilla | Listas |
 | 57 | Ébène | Listas |
-| 58 | Victorioso Victory | Pendientes |
+| 58 | Victorioso Victory | Listas |
 | 59 | Black Origami | Listas |
 | 60 | Anarch | Listas |
 | 61 | Yeah! Parfum | Pendientes |
@@ -185,3 +185,7 @@ La comparación y la deduplicación de recomendaciones distinguen la marca para 
 - Glacier Heaven (`glacier-heaven`)
 - Glacier Ultra (`glacier-ultra`)
 - Glossy (`glossy`)
+
+## Victorioso Nero / Victory
+
+La foto enviada corresponde al envase Victorioso Nero, antes llamado Victorioso Victory ([referencia de Jomashop](https://www.jomashop.com/open-box-maison-alhambra-mens-victorioso-nero-edp-spray-3-4-oz-fragrances-6291108735930.html)). Se conserva el ID `victorioso-victory`, sus acordes e indicadores; el nombre visible es Victorioso Nero (Victory). La lámina conserva exactamente las seis notas de la captura del usuario, sin incorporar notas de fuentes externas.
