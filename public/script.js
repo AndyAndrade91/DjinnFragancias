@@ -12563,8 +12563,7 @@ indicadores: [
       "Fresco",
       51
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "jorge-di-profumo",
@@ -12641,8 +12640,7 @@ indicadores: [
       "Dulce",
       45
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "toro-pour-homme",
