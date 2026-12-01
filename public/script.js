@@ -16669,26 +16669,30 @@ function manejarAccion(e, id) {
 }
 
 function prepararWhatsApp(entradas) {
-  const compras = [], consultas = [];
-  entradas.forEach(([id, n]) => {
+  const items = entradas.map(([id, n]) => {
     const p = porId(id);
-    const linea = `• ${n} x ${p.nombre}`;
-    if (tieneStockConPrecio(p)) {
-      compras.push(`${linea} — ${precioUYU.format(INVENTARIO[p.id].precio)} UYU c/u`);
-    } else {
-      consultas.push(linea);
-    }
+    return { p, cantidad: n, conPrecio: tieneStockConPrecio(p) };
+  });
+  const hayCompra = items.some((item) => item.conPrecio);
+  const hayConsulta = items.some((item) => !item.conPrecio);
+  const mixto = hayCompra && hayConsulta;
+  const referencia = items.length === 1 ? "este perfume" : "estos perfumes";
+  const intencion = mixto
+    ? "Quiero comprar los perfumes con precio y consultar cuánto salen los demás:"
+    : hayCompra
+      ? `Quiero comprar ${referencia}:`
+      : `¿Me decís el precio de ${referencia}?`;
+  const lineas = items.map(({ p, cantidad, conPrecio }) => {
+    const detalle = conPrecio
+      ? ` — ${precioUYU.format(INVENTARIO[p.id].precio).replace(/\u00a0/g, " ")} UYU c/u`
+      : mixto ? " — precio a consultar" : "";
+    return `• ${cantidad} x ${p.nombre}${detalle}`;
   });
 
-  const partes = [`¡Hola ${MARCA}!`];
-  if (compras.length) partes.push(`Quiero comprar:\n\n${compras.join("\n")}`);
-  if (consultas.length) partes.push(`${compras.length ? "También quisiera consultar el precio de:" : "¿Me decís el precio de estas fragancias?"}\n\n${consultas.join("\n")}`);
-  partes.push("¡Gracias!");
-
   return {
-    mensaje: partes.join("\n\n"),
-    accion: compras.length
-      ? (consultas.length ? "Comprar y consultar por WhatsApp" : "Comprar por WhatsApp")
+    mensaje: `¡Hola ${MARCA}! ${intencion}\n\n${lineas.join("\n")}\n\n¡Gracias!`,
+    accion: hayCompra
+      ? (hayConsulta ? "Comprar y consultar por WhatsApp" : "Comprar por WhatsApp")
       : "Consultar precios por WhatsApp",
   };
 }
