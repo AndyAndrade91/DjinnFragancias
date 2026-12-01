@@ -13747,12 +13747,11 @@ indicadores: [
       "Herbal",
       57
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "victorioso-legend",
-  "nombre": "Victorioso Legend - Maison Alhambra",
+  "nombre": "Victorioso Myth (Legend) - Maison Alhambra",
   "genero": null,
   "ml": null,
   "etiqueta": "",
@@ -13821,8 +13820,7 @@ indicadores: [
       "Cálido especiado",
       46
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "sugar-me-carrot-cake",
@@ -13899,8 +13897,7 @@ indicadores: [
       "Especiado suave",
       57
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "pink-eclipse",
@@ -13973,8 +13970,7 @@ indicadores: [
       "Fresco",
       46
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "your-touch",

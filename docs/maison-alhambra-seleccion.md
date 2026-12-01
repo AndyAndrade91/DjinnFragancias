@@ -3,8 +3,8 @@
 Lista de 100 perfumes indicada por el usuario. Se incorporan los 61 del archivo `maison_alhambra_61_nuevos_populares.txt`, Hercules y Jean Lowe Fantasme (con sus datos enviados por separado). Los 37 restantes ya tenían tarjeta.
 
 - **114 Maison Alhambra**: los 100 seleccionados y 14 extras con fotos hechas.
-- **87** tienen foto de producto y lámina de notas listas: 73 de los 100 y los 14 extras.
-- **27** seleccionados esperan fotos.
+- **91** tienen foto de producto y lámina de notas listas: 77 de los 100 y los 14 extras.
+- **23** seleccionados esperan fotos.
 - **48** tarjetas anteriores sin foto y fuera de la selección se retiran.
 - Las tarjetas conservadas, sus IDs y todas las fotos existentes se mantienen.
 
@@ -77,12 +77,12 @@ La comparación y la deduplicación de recomendaciones distinguen la marca para 
 | 58 | Victorioso Victory | Listas |
 | 59 | Black Origami | Listas |
 | 60 | Anarch | Listas |
-| 61 | Yeah! Parfum | Pendientes |
+| 61 | Yeah! Parfum | Listas |
 | 62 | Fusion Intense | Listas |
 | 63 | Baroque Rouge 540 | Listas |
-| 64 | Victorioso Legend | Pendientes |
-| 65 | Sugar Me Carrot Cake | Pendientes |
-| 66 | Pink Eclipse | Pendientes |
+| 64 | Victorioso Legend | Listas |
+| 65 | Sugar Me Carrot Cake | Listas |
+| 66 | Pink Eclipse | Listas |
 | 67 | Your Touch | Pendientes |
 | 68 | Decadent Dream | Listas |
 | 69 | Galatea | Listas |
@@ -189,3 +189,7 @@ La comparación y la deduplicación de recomendaciones distinguen la marca para 
 ## Victorioso Nero / Victory
 
 La foto enviada corresponde al envase Victorioso Nero, antes llamado Victorioso Victory ([referencia de Jomashop](https://www.jomashop.com/open-box-maison-alhambra-mens-victorioso-nero-edp-spray-3-4-oz-fragrances-6291108735930.html)). Se conserva el ID `victorioso-victory`, sus acordes e indicadores; el nombre visible es Victorioso Nero (Victory). La lámina conserva exactamente las seis notas de la captura del usuario, sin incorporar notas de fuentes externas.
+
+## Victorioso Myth / Legend
+
+La foto enviada corresponde a Victorioso Myth, antes llamado Victorioso Legend ([referencia de Jomashop](https://www.jomashop.com/maison-alhambra-mens-victorioso-legend-edp-spray-3-4-oz-fragrances-6291108735947.html)). Se conserva el ID `victorioso-legend`, acordes e indicadores; el nombre visible es Victorioso Myth (Legend). La lámina conserva las ocho notas de la captura del usuario.
