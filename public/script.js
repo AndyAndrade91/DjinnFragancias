@@ -13017,8 +13017,7 @@ indicadores: [
       "Amaderado",
       51
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "jean-lowe-ombre",
@@ -13095,8 +13094,7 @@ indicadores: [
       "Dulce",
       50
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "philos-pura",
