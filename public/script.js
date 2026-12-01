@@ -12709,8 +12709,7 @@ indicadores: [
       "Ámbar",
       44
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "salvo-intense",
@@ -12787,8 +12786,7 @@ indicadores: [
       "Especiado suave",
       48
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "rose-petals",
@@ -12865,8 +12863,7 @@ indicadores: [
       "Metálico",
       50
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "narcotic-flower",
@@ -12943,8 +12940,7 @@ indicadores: [
       "Musgoso",
       57
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "megara",

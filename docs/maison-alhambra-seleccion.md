@@ -3,8 +3,8 @@
 Lista de 100 perfumes indicada por el usuario. Se incorporan los 61 del archivo `maison_alhambra_61_nuevos_populares.txt`, Hercules y Jean Lowe Fantasme (con sus datos enviados por separado). Los 37 restantes ya tenían tarjeta.
 
 - **114 Maison Alhambra**: los 100 seleccionados y 14 extras con fotos hechas.
-- **73** tienen foto de producto y lámina de notas listas: 59 de los 100 y los 14 extras.
-- **41** seleccionados esperan fotos.
+- **77** tienen foto de producto y lámina de notas listas: 63 de los 100 y los 14 extras.
+- **37** seleccionados esperan fotos.
 - **48** tarjetas anteriores sin foto y fuera de la selección se retiran.
 - Las tarjetas conservadas, sus IDs y todas las fotos existentes se mantienen.
 
@@ -50,12 +50,12 @@ La comparación y la deduplicación de recomendaciones distinguen la marca para 
 | 31 | Sceptre Bronzite | Listas |
 | 32 | Glacier Bold | Listas |
 | 33 | Jorge di Profumo | Listas |
-| 34 | Toro Pour Homme | Pendientes |
+| 34 | Toro Pour Homme | Listas |
 | 35 | Glacier Le Noir | Listas |
-| 36 | Salvo Intense | Pendientes |
+| 36 | Salvo Intense | Listas |
 | 37 | Dark Door Sport | Listas |
-| 38 | Rose Petals | Pendientes |
-| 39 | Narcotic Flower | Pendientes |
+| 38 | Rose Petals | Listas |
+| 39 | Narcotic Flower | Listas |
 | 40 | Baroque Satin Oud | Listas |
 | 41 | Exclusif Tabac | Listas |
 | 42 | Megara | Pendientes |
