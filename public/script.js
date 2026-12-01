@@ -12137,8 +12137,7 @@ indicadores: [
       "Fresco especiado",
       44
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "kismet-for-men",
@@ -12207,8 +12206,7 @@ indicadores: [
       "Balsámico",
       46
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "kismet-for-women",
