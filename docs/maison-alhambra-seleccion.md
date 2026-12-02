@@ -3,8 +3,8 @@
 Lista de 100 perfumes indicada por el usuario. Se incorporan los 61 del archivo `maison_alhambra_61_nuevos_populares.txt`, Hercules y Jean Lowe Fantasme (con sus datos enviados por separado). Los 37 restantes ya tenían tarjeta.
 
 - **114 Maison Alhambra**: los 100 seleccionados y 14 extras con fotos hechas.
-- **91** tienen foto de producto y lámina de notas listas: 77 de los 100 y los 14 extras.
-- **23** seleccionados esperan fotos.
+- **95** tienen foto de producto y lámina de notas listas: 81 de los 100 y los 14 extras.
+- **19** seleccionados esperan fotos.
 - **48** tarjetas anteriores sin foto y fuera de la selección se retiran.
 - Las tarjetas conservadas, sus IDs y todas las fotos existentes se mantienen.
 
@@ -83,15 +83,15 @@ La comparación y la deduplicación de recomendaciones distinguen la marca para 
 | 64 | Victorioso Legend | Listas |
 | 65 | Sugar Me Carrot Cake | Listas |
 | 66 | Pink Eclipse | Listas |
-| 67 | Your Touch | Pendientes |
+| 67 | Your Touch | Listas |
 | 68 | Decadent Dream | Listas |
 | 69 | Galatea | Listas |
 | 70 | Jean Lowe Fantasme | Pendientes |
 | 71 | Daring Blue For Life | Listas |
-| 72 | Sceptre Oceana | Pendientes |
+| 72 | Sceptre Oceana | Listas |
 | 73 | Dark Aoud | Listas |
-| 74 | La Charmante Eclatant | Pendientes |
-| 75 | Jorge di Profondo | Pendientes |
+| 74 | La Charmante Eclatant | Listas |
+| 75 | Jorge di Profondo | Listas |
 | 76 | Galactic Men Intense | Listas |
 | 77 | Philos Opus Noir | Pendientes |
 | 78 | Jean Lowe Matière | Pendientes |
@@ -193,3 +193,7 @@ La foto enviada corresponde al envase Victorioso Nero, antes llamado Victorioso 
 ## Victorioso Myth / Legend
 
 La foto enviada corresponde a Victorioso Myth, antes llamado Victorioso Legend ([referencia de Jomashop](https://www.jomashop.com/maison-alhambra-mens-victorioso-legend-edp-spray-3-4-oz-fragrances-6291108735947.html)). Se conserva el ID `victorioso-legend`, acordes e indicadores; el nombre visible es Victorioso Myth (Legend). La lámina conserva las ocho notas de la captura del usuario.
+
+## Jorge di Profumo Deep Blue / Jorge di Profondo
+
+La foto enviada usa Jorge di Profumo Deep Blue, antes llamado Jorge di Profondo ([referencia de Jomashop](https://www.jomashop.com/maison-alhambra-jorge-di-profumo-deep-blue-edp-3-4-oz-fragrances-6291108735916.html)). Se conserva el ID `jorge-di-profondo`, sus acordes e indicadores; el nombre visible incluye ambos nombres. La lámina conserva las doce notas de la captura del usuario.

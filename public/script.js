@@ -14047,8 +14047,7 @@ indicadores: [
       "Atalcado",
       47
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "sceptre-oceana",
@@ -14109,8 +14108,7 @@ indicadores: [
       "Atalcado",
       47
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "la-charmante-eclatant",
@@ -14179,12 +14177,11 @@ indicadores: [
       "Avainillado",
       47
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "jorge-di-profondo",
-  "nombre": "Jorge di Profondo - Maison Alhambra",
+  "nombre": "Jorge di Profumo Deep Blue (Jorge di Profondo) - Maison Alhambra",
   "genero": null,
   "ml": null,
   "etiqueta": "",
@@ -14253,8 +14250,7 @@ indicadores: [
       "Salado",
       45
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "philos-opus-noir",
