@@ -14915,8 +14915,7 @@ indicadores: [
       "Pachulí",
       45
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "monocline-01",
@@ -14973,8 +14972,7 @@ indicadores: [
       "Atalcado",
       37
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "opera-noir",

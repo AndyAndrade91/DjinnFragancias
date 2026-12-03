@@ -3,8 +3,8 @@
 Lista de 100 perfumes indicada por el usuario. Se incorporan los 61 del archivo `maison_alhambra_61_nuevos_populares.txt`, Hercules y Jean Lowe Fantasme (con sus datos enviados por separado). Los 37 restantes ya tenían tarjeta.
 
 - **114 Maison Alhambra**: los 100 seleccionados y 14 extras con fotos hechas.
-- **103** tienen foto de producto y lámina de notas listas: 89 de los 100 y los 14 extras.
-- **11** seleccionados esperan fotos.
+- **105** tienen foto de producto y lámina de notas listas: 91 de los 100 y los 14 extras.
+- **9** seleccionados esperan fotos.
 - **48** tarjetas anteriores sin foto y fuera de la selección se retiran.
 - Las tarjetas conservadas, sus IDs y todas las fotos existentes se mantienen.
 
@@ -102,8 +102,8 @@ La comparación y la deduplicación de recomendaciones distinguen la marca para 
 | 83 | The Artist No.1 | Listas |
 | 84 | Karat | Listas |
 | 85 | Terra | Listas |
-| 86 | Philos Messenger | Pendientes |
-| 87 | Monocline 01 | Pendientes |
+| 86 | Philos Messenger | Listas |
+| 87 | Monocline 01 | Listas |
 | 88 | Glacier Pour Homme | Listas |
 | 89 | Coral Blush | Listas |
 | 90 | 05 Domino Essence | Listas |
