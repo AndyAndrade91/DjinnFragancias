@@ -3,8 +3,8 @@
 Lista de 100 perfumes indicada por el usuario. Se incorporan los 61 del archivo `maison_alhambra_61_nuevos_populares.txt`, Hercules y Jean Lowe Fantasme (con sus datos enviados por separado). Los 37 restantes ya tenían tarjeta.
 
 - **114 Maison Alhambra**: los 100 seleccionados y 14 extras con fotos hechas.
-- **95** tienen foto de producto y lámina de notas listas: 81 de los 100 y los 14 extras.
-- **19** seleccionados esperan fotos.
+- **99** tienen foto de producto y lámina de notas listas: 85 de los 100 y los 14 extras.
+- **15** seleccionados esperan fotos.
 - **48** tarjetas anteriores sin foto y fuera de la selección se retiran.
 - Las tarjetas conservadas, sus IDs y todas las fotos existentes se mantienen.
 
@@ -93,10 +93,10 @@ La comparación y la deduplicación de recomendaciones distinguen la marca para 
 | 74 | La Charmante Eclatant | Listas |
 | 75 | Jorge di Profondo | Listas |
 | 76 | Galactic Men Intense | Listas |
-| 77 | Philos Opus Noir | Pendientes |
-| 78 | Jean Lowe Matière | Pendientes |
-| 79 | Léonie Intense | Pendientes |
-| 80 | Perseus Exclusif | Pendientes |
+| 77 | Philos Opus Noir | Listas |
+| 78 | Jean Lowe Matière | Listas |
+| 79 | Léonie Intense | Listas |
+| 80 | Perseus Exclusif | Listas |
 | 81 | Minerva | Pendientes |
 | 82 | Decadent Wonder | Listas |
 | 83 | The Artist No.1 | Pendientes |

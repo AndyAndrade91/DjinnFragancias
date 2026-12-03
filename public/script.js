@@ -14327,8 +14327,7 @@ indicadores: [
       "Ámbar",
       57
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "jean-lowe-matiere",
@@ -14405,8 +14404,7 @@ indicadores: [
       "Balsámico",
       55
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "leonie-intense",
@@ -14483,8 +14481,7 @@ indicadores: [
       "Amaderado",
       52
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "perseus-exclusif",
@@ -14561,8 +14558,7 @@ indicadores: [
       "Florales",
       51
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "minerva",
