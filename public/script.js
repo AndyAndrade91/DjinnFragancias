@@ -14635,8 +14635,7 @@ indicadores: [
       "Verde",
       48
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "the-artist-no-1",
@@ -14713,8 +14712,7 @@ indicadores: [
       "Terrosos",
       46
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "karat",
@@ -14783,8 +14781,7 @@ indicadores: [
       "Tropical",
       46
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "terra-maison-alhambra",
@@ -14841,8 +14838,7 @@ indicadores: [
       "Atalcado",
       48
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "philos-messenger",
