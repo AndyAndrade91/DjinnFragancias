@@ -15585,8 +15585,7 @@ indicadores: [
       "Balsámico",
       44
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 ];
 
