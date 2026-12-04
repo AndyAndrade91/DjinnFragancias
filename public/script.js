@@ -16215,7 +16215,7 @@ const buscador = $("#buscador"),
 /* =====================================================================
    BUSCADOR INTELIGENTE
    Sugiere fragancias del catálogo, tolera errores leves y no exige servidor.
-   Un pequeño retraso evita reconstruir 198 tarjetas por cada pulsación.
+   La primera letra filtra al instante; las siguientes agrupan pulsaciones rápidas.
    ===================================================================== */
 const sugerencias = $("#sugerencias");
 let resultadosSugeridos = [];
@@ -16262,7 +16262,7 @@ const indiceBusqueda = PERFUMES.map((p) => ({
 
 function sugerirPerfumes(consulta) {
   const texto = norm(consulta.trim()).replace(/\s+/g, " ");
-  if (texto.length < 2) return [];
+  if (!texto) return [];
   const partes = texto.split(" ");
   return indiceBusqueda
     .map((item) => {
@@ -16349,7 +16349,8 @@ q.addEventListener("input", () => {
   busquedaCerrada = false;
   mostrarSugerencias();
   clearTimeout(esperaBusqueda);
-  esperaBusqueda = setTimeout(render, 140);
+  if (q.value.trim().length <= 1) render();
+  else esperaBusqueda = setTimeout(render, 140);
 });
 
 q.addEventListener("focus", () => {
