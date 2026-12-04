@@ -15049,8 +15049,7 @@ indicadores: [
       "Pachulí",
       55
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "renee-carmine",
@@ -15107,8 +15106,7 @@ indicadores: [
       "Florales",
       41
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "la-voie",
@@ -15173,8 +15171,7 @@ indicadores: [
       "Almizclado",
       46
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "philos-centro",
@@ -15251,8 +15248,7 @@ indicadores: [
       "Fresco especiado",
       59
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "zaffiro-collection-crafted-oud",

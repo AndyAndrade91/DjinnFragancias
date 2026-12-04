@@ -3,8 +3,8 @@
 Lista de 100 perfumes indicada por el usuario. Se incorporan los 61 del archivo `maison_alhambra_61_nuevos_populares.txt`, Hercules y Jean Lowe Fantasme (con sus datos enviados por separado). Los 37 restantes ya tenían tarjeta.
 
 - **114 Maison Alhambra**: los 100 seleccionados y 14 extras con fotos hechas.
-- **105** tienen foto de producto y lámina de notas listas: 91 de los 100 y los 14 extras.
-- **9** seleccionados esperan fotos.
+- **109** tienen foto de producto y lámina de notas listas: 95 de los 100 y los 14 extras.
+- **5** seleccionados esperan fotos.
 - **48** tarjetas anteriores sin foto y fuera de la selección se retiran.
 - Las tarjetas conservadas, sus IDs y todas las fotos existentes se mantienen.
 
@@ -107,10 +107,10 @@ La comparación y la deduplicación de recomendaciones distinguen la marca para 
 | 88 | Glacier Pour Homme | Listas |
 | 89 | Coral Blush | Listas |
 | 90 | 05 Domino Essence | Listas |
-| 91 | Opera Noir | Pendientes |
-| 92 | Renee Carmine | Pendientes |
-| 93 | La Voie | Pendientes |
-| 94 | Philos Centro | Pendientes |
+| 91 | Opera Noir | Listas |
+| 92 | Renee Carmine | Listas |
+| 93 | La Voie | Listas |
+| 94 | Philos Centro | Listas |
 | 95 | Zaffiro Collection Crafted Oud | Pendientes |
 | 96 | Céleste | Listas |
 | 97 | Baroque Rouge Extrait | Listas |
