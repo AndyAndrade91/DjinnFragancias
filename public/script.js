@@ -15309,8 +15309,7 @@ indicadores: [
       "Cálido especiado",
       47
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "so-candid",
@@ -15367,8 +15366,7 @@ indicadores: [
       "Cítrico",
       43
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "mia-dolcezza",
@@ -15445,8 +15443,7 @@ indicadores: [
       "Cítrico",
       49
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "hercules",
@@ -15523,8 +15520,7 @@ indicadores: [
       "Balsámico",
       61
     ]
-  ],
-  "fotosPendientes": true
+  ]
 },
 {
   "id": "jean-lowe-fantasme",
