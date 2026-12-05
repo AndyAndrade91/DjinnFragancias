@@ -17887,7 +17887,7 @@ function frasco(color) {
   </svg>`;
 }
 
-/* Si una foto no existe todavía, mostramos un aviso con el nombre que tiene que tener el archivo */
+/* Si una foto falta, mostramos un reemplazo sin exponer rutas internas. */
 document.addEventListener(
   "error",
   (e) => {
@@ -17909,7 +17909,7 @@ document.addEventListener(
       ph.innerHTML = frasco(t.dataset.color);
     } else {
       ph.classList.add("ph-txt");
-      ph.innerHTML = `<p>Acá va tu foto de ${TIPOS_FOTO[i].toLowerCase()}</p><small>${esc(t.getAttribute("src"))}</small>`;
+      ph.textContent = "Imagen de notas pendiente";
     }
 
     t.replaceWith(ph);
